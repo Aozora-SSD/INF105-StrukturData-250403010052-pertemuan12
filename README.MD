@@ -28,3 +28,10 @@ Tukar dengan 80: [90, 80, 70, 30, 10, 60, 50]
 
 ### Tugas 2
 ![Hasil Tugas 2](png/TUGAS_2.png)
+
+Analisi 3
+
+_counter menjaga tugas berprioritas sama keluar sesuai urutan masuk (FIFO). Tanpa itu, Python membandingkan nama tugas secara alfabetis, sehingga "Handle Memory Fault" akan mendahului "Interrupt Keyboard".
+
+### Tugas 3
+![Hasil Tugas 3](png/TUGAS_3.png)
