@@ -39,6 +39,10 @@ _counter menjaga tugas berprioritas sama keluar sesuai urutan masuk (FIFO). Tanp
 ##### Studi Kasus 
 
 ### Studi Kasus 1
-![Hasil Studi_Kasus1](png/Studi_Kasus1.png)
+![Hasil Studi_Kasus1](png/Studi_kasus1.png)
+
+2.Jika Fajar di indeks 4: parent = (4 - 1) // 2 = 1, anak kiri = 2(4) + 1 = 9, anak kanan = 2(4) + 2 = 10. Heap hanya berisi 6 elemen (indeks 0 sampai 5), jadi indeks 9 dan 10 tidak ada dan Fajar tidak punya anak. Ini hanya pengandaian soal, karena pada tracing di atas Fajar berada di indeks 2.
+
+Mengapa elemen terakhir dipindah ke indeks 0? Jika indeks 0 langsung dihapus lalu semua elemen digeser ke kiri, prosesnya butuh O(N) dan hubungan parent-anak jadi kacau, sehingga heap harus disusun ulang. Dengan memindahkan elemen terakhir ke indeks 0, bentuk complete binary tree tetap terjaga, dan cukup dilakukan sift-down sepanjang tinggi pohon, yaitu O(log N).
 
 
