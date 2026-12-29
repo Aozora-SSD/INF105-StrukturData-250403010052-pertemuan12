@@ -11,12 +11,19 @@ Binary Heap selalu berbentuk Complete Binary Tree, artinya setiap level terisi p
 Analisi 2
 
 Awal: [90, 80, 70, 30, 10, 60, 50]
+
 Tambah 95: [90, 80, 70, 30, 10, 60, 50, 95]
+
 Tukar dengan 30: [90, 80, 70, 95, 10, 60, 50, 30]
+
 Tukar dengan 80: [90, 95, 70, 80, 10, 60, 50, 30]
+
 Tukar dengan 90: [95, 90, 70, 80, 10, 60, 50, 30]
+
 extract_max(), 30 pindah ke root: [30, 90, 70, 80, 10, 60, 50]
+
 Tukar dengan 90: [90, 30, 70, 80, 10, 60, 50]
+
 Tukar dengan 80: [90, 80, 70, 30, 10, 60, 50]
 
 ### Tugas 2
