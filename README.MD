@@ -35,3 +35,10 @@ _counter menjaga tugas berprioritas sama keluar sesuai urutan masuk (FIFO). Tanp
 
 ### Tugas 3
 ![Hasil Tugas 3](png/TUGAS_3.png)
+
+##### Studi Kasus 
+
+### Studi Kasus 1
+![Hasil Studi_Kasus1](png/Studi_Kasus1.png)
+
+
